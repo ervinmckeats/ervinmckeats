@@ -40,7 +40,7 @@ Senior DevOps Engineer · Site Reliability Engineer (SRE) · Platform Engineer �
 
 | Period | Role | Company |
 |---|---|---|
-| 2025 – now | Software Engineer (SRE) | Confidential company (under NDA) |
+| 2025 – now | Software Engineer (SRE) | Confidential company (NDA) |
 | 2023 – 2025 | Infrastructure Architect | E-Technologies |
 | 2018 – 2023 | Linux System Administrator / SRE Lead | Federal State Institution (government) |
 | 2015 – 2018 | Server Administrator | Digital Xezze JSC |
@@ -54,7 +54,7 @@ Senior DevOps Engineer · Site Reliability Engineer (SRE) · Platform Engineer �
 
 Recruiters and hiring managers: message me on [LinkedIn](https://www.linkedin.com/in/ai-ops-devops). Full CV on request.
 
-[![LinkedIn · Open to work](https://img.shields.io/badge/LinkedIn-open%20to%20work-2ea44f?logo=linkedin&logoColor=white&labelColor=0A66C2)](https://www.linkedin.com/in/ai-ops-devops)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-open%20to%20work-2ea44f?logo=linkedin&logoColor=white&labelColor=0A66C2)](https://www.linkedin.com/in/ai-ops-devops)
 [![Email](https://img.shields.io/badge/Email-ervinmckeats%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:ervinmckeats@gmail.com)
 [![Telegram](https://img.shields.io/badge/Telegram-%40mxm39-26A5E4?logo=telegram&logoColor=white)](https://t.me/mxm39)
 
